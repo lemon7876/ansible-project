@@ -1,0 +1,24 @@
+---
+- name: Verify
+  hosts: all
+  gather_facts: false
+  tasks:
+    - name: Check if Nginx is installed
+      ansible.builtin.package:
+        name: nginx
+        state: present
+      check_mode: true
+      register: nginx_installed
+
+    - name: Assert Nginx is running
+      ansible.builtin.service:
+        name: nginx
+        state: started
+      check_mode: true
+      register: nginx_status
+
+    - name: Verify assertions
+      ansible.builtin.assert:
+        that:
+          - not nginx_installed.changed
+          - not nginx_status.changed
