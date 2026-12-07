@@ -1,0 +1,8 @@
+---
+skip_list:
+  - galaxy[no-tags]
+  - yaml[line-length]
+  - name[play]
+  - meta-incorrect
+  - schema[meta]
+  - yaml[comments]
