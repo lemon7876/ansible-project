@@ -1,7 +1,7 @@
 galaxy_info:
   author: lemon7876
-  description: Role for installing and configuring Nginx
-  company: Your College Name
+  description: Nginx role
+  company: College
   license: MIT
   min_ansible_version: "2.9"
   platforms:
@@ -9,4 +9,5 @@ galaxy_info:
       versions:
         - all
   galaxy_tags: []
+
 dependencies: []
